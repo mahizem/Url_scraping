@@ -355,7 +355,7 @@ def run_scraper(csv_file_path=CSV_FILE_PATH, driver_path=CHROME_DRIVER_PATH, hea
     results = []
     
     try:
-
+        # Read URLs from CSV
 
             df = pd.read_csv(csv_file_path) 
             URL_COLUMN_HEADER = df.columns[1]  
